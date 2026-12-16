@@ -1,0 +1,3 @@
+root = Stack([a, b])
+a = Text("Gym bag")
+b = Checklist(["Shoes", "Towel", "Water bottle", "Lock"])

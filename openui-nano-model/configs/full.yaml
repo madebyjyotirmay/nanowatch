@@ -1,0 +1,18 @@
+# The released model: trains all weights on the larger dataset (generate_prompts.py --extra 3.5).
+model: models/base
+train: true
+data: data
+fine_tune_type: full
+mask_prompt: true
+num_layers: -1
+batch_size: 8
+iters: 3600
+learning_rate: 1.0e-4
+lr_schedule: {name: cosine_decay, warmup: 100, arguments: [1.0e-4, 3600, 1.0e-6]}
+max_seq_length: 512
+steps_per_report: 100
+steps_per_eval: 400
+val_batches: -1
+save_every: 1200
+seed: 7
+adapter_path: models/full

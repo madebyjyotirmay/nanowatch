@@ -1,0 +1,4 @@
+root = Stack([a, b, c])
+a = Text("Green tea")
+b = Timer("Steep", 180)
+c = Text("Water at 80 degrees, not boiling.")

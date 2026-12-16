@@ -1,0 +1,13 @@
+root = Card("One-pan pasta", [intro, prep, cook, done, again])
+intro = Text("Ten minutes, one pan, one clean hand.")
+prep = List([garlic, tomatoes, Checkbox("Boil the kettle")], "Prep")
+$garlic = false
+garlic = Checkbox("Slice 2 garlic cloves", $garlic)
+$tomatoes = false
+tomatoes = Checkbox("Halve the tomatoes", $tomatoes)
+cook = List([pasta, simmer, basil], "Cook")
+pasta = Checkbox("Pasta, garlic, tomatoes and hot water in the pan")
+simmer = Checkbox("Simmer 9 minutes, stirring")
+basil = Checkbox("Tear in basil, off the heat")
+done = Text("Rest it for a minute. It thickens as it sits.", "note")
+again = Button("Clear prep ticks", @Reset($garlic, $tomatoes))

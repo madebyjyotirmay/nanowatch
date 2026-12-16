@@ -1,0 +1,994 @@
+{
+ "model": "base-q4",
+ "data": "realistic",
+ "mode": "free",
+ "count": 50,
+ "syntax": 2.0,
+ "schema": 2.0,
+ "components": 6.0,
+ "parameters": 0.0,
+ "composition": 6.0,
+ "success": 0.0,
+ "exact": 0.0,
+ "truncated": 41,
+ "longest_prompt": 74,
+ "longest_output": 128,
+ "success_by_category": {
+  "composition": 0.0,
+  "modification": 0.0,
+  "single": 0.0,
+  "unsupported": 0.0
+ },
+ "results": [
+  {
+   "category": "single",
+   "user": "Wake me from my nap in twenty minutes",
+   "want": "root = Stack([a])\na = Timer(\"Nap\", 1200)",
+   "got": "Here's a simple OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 31,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "The pasta needs 11 minutes",
+   "want": "root = Stack([a])\na = Timer(\"Pasta\", 660)",
+   "got": "To convert the number of minutes to hours and minutes, you can use the following formula:\n\nHours = Minutes * 3600\n\nHere's how you can do it:\n\nHours = Minutes * 3600\n\nIn this formula, the minutes are multiplied by 3600, and then the result is divided by 24 to get the hours.\n\nHours = Minutes * 3600\n\nHours = 3600 * 60\n\nHours = 21600\n\nSo, the pasta needs",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 29,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Boil eggs, six and a half minutes",
+   "want": "root = Stack([a])\na = Timer(\"Eggs\", 390)",
+   "got": "Boil eggs, six and a half minutes.",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": false,
+   "prompt_tokens": 31,
+   "tokens": 11,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "I'm steeping tea for 4 min",
+   "want": "root = Stack([a])\na = Timer(\"Tea\", 240)",
+   "got": "Here's a simple OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 31,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "90 second countdown",
+   "want": "root = Stack([a])\na = Timer(\"Timer\", 90)",
+   "got": "Here's a simple countdown timer for Apple Watch:\n\n```\n10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 27,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Parking meter runs out in 2 hours",
+   "want": "root = Stack([a])\na = Timer(\"Parking\", 7200)",
+   "got": "To optimize the parking meter run, we need to adjust the timing of the meter run to minimize the time spent waiting. Here's a revised version of the code:\n\n```\npublic class ParkingMeter extends AppCompatActivity {\n    private static final String TAG = \"ParkingMeter\";\n    private static final String TIMEOUT = \"10\";\n    private static final String TIMEOUT_MIN = \"10\";\n    private static final String TIMEOUT_MAX = \"10\";\n\n    @Override\n    protected void onCreate(Bundle savedInstanceState) {\n        super.onCreate(saved",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 31,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Pizza's in the oven, 14 minutes to go",
+   "want": "root = Stack([a])\na = Timer(\"Pizza\", 840)",
+   "got": "Here's a Python function that takes in a time in seconds and returns the number of minutes until the pizza is ready:\n\n```python\ndef pizza_in_oven(time):\n    minutes = time // 60\n    if minutes > 0:\n        return minutes\n    else:\n        return 0\n```\n\nThis function calculates the number of minutes until the pizza is ready by dividing the current time by 60 and subtracting 1. If the time is 0, it means the pizza is ready, so it returns 0. Otherwise, it returns the number of minutes until the pizza is ready.\n",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 35,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "An hour and fifteen minutes for the roast",
+   "want": "root = Stack([a])\na = Timer(\"Roast\", 4500)",
+   "got": "Here's a revised version of the sentence:\n\n\"An hour and fifteen minutes for the roast.\"\n\nI changed \"for the roast\" to \"for the roast\" to make the sentence more concise and idiomatic. I also changed \"for the roast\" to \"for the roast\" to correct the spelling error and make the sentence flow better. The word \"for\" is used to indicate a prepositional phrase, which is used to describe the action of moving or moving something. In this case, it's describing the action of moving the roast.\n\nAlternatively, you could also use \"for\" instead of \"for",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 30,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Let me meditate for a quarter of an hour",
+   "want": "root = Stack([a])\na = Timer(\"Meditation\", 900)",
+   "got": "Here's a simple OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 31,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "One minute plank",
+   "want": "root = Stack([a])\na = Timer(\"Plank\", 60)",
+   "got": "I'm ready to help you with your project. What's your project?",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": false,
+   "prompt_tokens": 25,
+   "tokens": 16,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "I should drink eight glasses of water today",
+   "want": "root = Stack([a])\na = Counter(\"Water\", 0, 8)",
+   "got": "Here's a simple OpenUI Lang for Apple Watch that uses OpenAPI to provide a simple API endpoint:\n\n```\napi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi.openapi",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 30,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Swim 40 laps",
+   "want": "root = Stack([a])\na = Counter(\"Laps\", 0, 40)",
+   "got": "Here's a simple OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 29,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Count to 100",
+   "want": "root = Stack([a])\na = Counter(\"Counter\", 0, 100)",
+   "got": "Here's how you can count to 100 using OpenUI Lang:\n\n```\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n```\n\nThis code uses the OpenUI Lang API to count the number of times each number appears in the given range. The `count` method returns the number of times each number appears, and the `count` method returns the number of times each number appears in the range.\n\nNote that this code assumes that the range is inclusive, meaning that the number is not excluded from the range. If you want to exclude numbers",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 28,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Already had 3 coffees, my limit is 5",
+   "want": "root = Stack([a])\na = Counter(\"Coffee\", 3, 5)",
+   "got": "I'm sorry for the misunderstanding, but as an open-source language, OpenUI is not a language that can be used to create coffees. However, I can help you with your coffee problem.\n\nCan you please provide more details about your coffee problem? For example, what type of coffee are you using, what is your preferred brewing method, and what is your preferred level of coffee? This will help me better understand your coffee preferences and provide a more accurate solution.",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": false,
+   "prompt_tokens": 34,
+   "tokens": 98,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Tally up 12 boxes while I unload the van",
+   "want": "root = Stack([a])\na = Counter(\"Boxes\", 0, 12)",
+   "got": "Here's how you can tally up 12 boxes while you unload the van:\n\n**OpenUI Lang for Apple Watch**\n\nOpenUI Lang is a powerful tool for Apple Watch users to manage their apps, workflows, and workflows. It allows you to:\n\n1. **Unload the van**: Simply open the OpenUI Lang app and navigate to the \"Open\" menu.\n2. **Tally up**: Use the \"Tally up\" button to tally up the boxes.\n3. **Add a task**: Add a task to your list. For example, you can add a task to \"",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 35,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Reading goal, 25 pages",
+   "want": "root = Stack([a])\na = Counter(\"Pages\", 0, 25)",
+   "got": "Here's a rewritten version of the text with some suggested improvements:\n\n\"The goal of this project is to create a new iOS app that will allow users to track their daily activities, including exercise, nutrition, and sleep. This app will provide users with a comprehensive and personalized plan to help them achieve their fitness goals. The app will also allow users to track their progress and stay motivated to reach their fitness goals.\n\nThe goal of this project is to create a new iOS app that will allow users to track their daily activities, including exercise, nutrition, and sleep. This app will provide users with a comprehensive and personalized plan to",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 29,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "I'm buying milk, eggs and bread",
+   "want": "root = Stack([a])\na = Checklist([\"Milk\", \"Eggs\", \"Bread\"])",
+   "got": "Here's how you can use OpenUI Lang in Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 30,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Remember keys, wallet, phone",
+   "want": "root = Stack([a])\na = Checklist([\"Keys\", \"Wallet\", \"Phone\"])",
+   "got": "Here's how you can use OpenUI Lang in Apple Watch:\n\n**Keyboard Navigation**\n\nOpenUI Lang is a built-in UI library for Apple Watch that allows you to navigate through your watch's interface using keyboard shortcuts. Here's how you can use it:\n\n1. Open the Apple Watch app on your device.\n2. Tap on the Apple Watch icon (usually located in the top right corner of your screen).\n3. Tap on the Apple Watch app icon (usually located in the top left corner of your screen).\n4. Tap on the Apple Watch app icon (usually located in the top",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 28,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Things to pack: passport, charger, sunglasses, swimsuit",
+   "want": "root = Stack([a])\na = Checklist([\"Passport\", \"Charger\", \"Sunglasses\", \"Swimsuit\"])",
+   "got": "Here are some items to pack for a beach day at the beach:\n\n* **Comfortable Suit**: A beach towel, a beach jacket, and a beach umbrella are essentials.\n* **Comfortable Suit**: A beach towel, a beach jacket, and a beach umbrella are essentials.\n* **Comfortable Suit**: A beach towel, a beach jacket, and a beach umbrella are essentials.\n* **Comfortable Suit**: A beach towel, a beach jacket, and a beach umbrella are essentials.\n* **Comfortable Suit**: A beach towel, a beach jacket,",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 35,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Before I leave: lock the door, feed the cat, turn off the oven",
+   "want": "root = Stack([a])\na = Checklist([\"Lock the door\", \"Feed the cat\", \"Turn off the oven\"])",
+   "got": "Before leaving, I'll lock the door, feed the cat, turn off the oven.",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": false,
+   "prompt_tokens": 38,
+   "tokens": 19,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Shopping: bananas, rice, olive oil, garlic, onions",
+   "want": "root = Stack([a])\na = Checklist([\"Bananas\", \"Rice\", \"Olive oil\", \"Garlic\", \"Onions\"])",
+   "got": "Here's a simple OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 35,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Remind me on screen to breathe slowly",
+   "want": "root = Stack([a])\na = Text(\"Breathe slowly\")",
+   "got": "Here's a simple way to remind yourself to breathe:\n\n**Remind me on screen to breathe:**\n\n* Take a deep breath in through your nose and out through your mouth.\n* Feel your diaphragm expand and contract as you breathe in.\n* Exhale slowly through your mouth and out through your nose.\n* Breathe in through your nose and out through your mouth.\n* Feel your diaphragm expand and contract as you breathe in.\n* Exhale through your mouth and out through your nose.\n\nThis simple mantra can help you stay focused and calm, reminding you to breathe deeply and slowly",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 30,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Just show gate 22",
+   "want": "root = Stack([a])\na = Text(\"Gate 22\")",
+   "got": "Here's a simple example of OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 28,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Track three sets of push-ups with one minute rest",
+   "want": "root = Stack([a, b, c])\na = Text(\"Push-ups\")\nb = Counter(\"Sets\", 0, 3)\nc = Timer(\"Rest\", 60)",
+   "got": "Here are three sets of push-ups with one minute rest:\n\n1. **Push-Up 1**: Stand with your feet shoulder-width apart, bend your knees, and lower your body until your chest is parallel to the floor. Push your body back up to the starting position, then lower your body again until your chest is parallel to the floor. Repeat this pattern for 3 sets.\n\n2. **Push-Up 2**: Stand with your feet shoulder-width apart, bend your knees, and lower your body until your chest is parallel to the floor. Push your body back up to the starting position, then",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 33,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Doing squats today, 5 sets, two minutes between them",
+   "want": "root = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 5)\nc = Timer(\"Rest\", 120)",
+   "got": "Here's a simple OpenUI Lang for Apple Watch that simulates a squats workout:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 36,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Bench press 4x8, rest 90 seconds",
+   "want": "root = Stack([a, b, c, d])\na = Text(\"Bench press\")\nb = Counter(\"Sets\", 0, 4)\nc = Counter(\"Reps\", 0, 8)\nd = Timer(\"Rest\", 90)",
+   "got": "Here's a sample of OpenUI Lang for Apple Watch:\n\n```\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n[OpenUI Lang]\n\n",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 35,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Pull-ups: 3 rounds of 6",
+   "want": "root = Stack([a, b, c])\na = Text(\"Pull-ups\")\nb = Counter(\"Sets\", 0, 3)\nc = Counter(\"Reps\", 0, 6)",
+   "got": "Here are the 3 rounds of OpenUI Lang for Apple Watch:\n\n**Round 1: OpenUI Lang for Apple Watch**\n\nOpenUI Lang is a powerful tool for creating interactive and dynamic UI experiences on Apple Watch devices. Here's a brief overview of the OpenUI Lang API:\n\n- **API Key**: The OpenUI Lang API is a key-value pair API, which means it allows you to store and retrieve data in a structured format.\n- **API Key**: The OpenUI Lang API is a key-value pair API, which means it allows you to store and retrieve data in a structured",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 33,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Planks, hold 45 seconds, 3 times, half a minute off",
+   "want": "root = Stack([a, b, c, d])\na = Text(\"Planks\")\nb = Counter(\"Sets\", 0, 3)\nc = Timer(\"Hold\", 45)\nd = Timer(\"Rest\", 30)",
+   "got": "Here's a simplified version of the OpenUI Lang for Apple Watch:\n\n```\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\nOpenUI Lang\n\n",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 39,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Six sets of lunges please with 30 seconds to recover",
+   "want": "root = Stack([a, b, c])\na = Text(\"Lunges\")\nb = Counter(\"Sets\", 0, 6)\nc = Timer(\"Rest\", 30)",
+   "got": "Here are six lunges with 30 seconds to recover:\n\n**Lunges with 30 seconds to recover**\n\n**Lunges with 30 seconds to recover**\n\n**Lunges with 30 seconds to recover**\n\n**Lunges with 30 seconds to recover**\n\n**Lunges with 30 seconds to recover**\n\n**Lunges with 30 seconds to recover**\n\n**Lunges with 30 seconds to recover**\n\n**Lunges with 30 seconds to recover**\n\n**",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 35,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Deadlifts, 5 by 5, three minute rests",
+   "want": "root = Stack([a, b, c, d])\na = Text(\"Deadlifts\")\nb = Counter(\"Sets\", 0, 5)\nc = Counter(\"Reps\", 0, 5)\nd = Timer(\"Rest\", 180)",
+   "got": "Here's a rewritten version of the text with some minor edits for clarity and flow:\n\n\"For the 5-minute rest, I'll be using a deadlift technique. This technique involves lifting the barbell at the hips and using the hips to lift the weight. I'll be using a deadlift technique, which is a variation of the deadlift technique. This variation is designed to help improve strength and reduce the risk of injury.\n\nI'll be using a deadlift technique, which is a variation of the deadlift technique. This variation is designed to help improve strength and reduce the risk of injury. By using",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 35,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Run for 20 minutes and then stretch for 5",
+   "want": "root = Stack([a, b])\na = Timer(\"Run\", 1200)\nb = Timer(\"Stretch\", 300)",
+   "got": "Here's a simple OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n\n// Language\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 34,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Rice 18 minutes, chicken 25 minutes",
+   "want": "root = Stack([a, b])\na = Timer(\"Rice\", 1080)\nb = Timer(\"Chicken\", 1500)",
+   "got": "Here's a simplified version of the recipe:\n\n**Ingredients**\n\n* 1 cup of cooked rice\n* 1 cup of cooked chicken\n* 1 cup of water\n* 1 tablespoon of oil\n* 1 teaspoon of salt\n* 1 teaspoon of sugar\n* 1 teaspoon of pepper\n* 1 teaspoon of paprika\n* 1 teaspoon of garlic powder\n* 1 teaspoon of ginger powder\n* 1 teaspoon of onion powder\n* 1 teaspoon of soy sauce\n* 1 teaspoon of sesame oil\n* 1 teaspoon of sesame seeds\n\n**Instructions**\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 34,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Yoga for half an hour, bring mat, towel and water",
+   "want": "root = Stack([a, b])\na = Timer(\"Yoga\", 1800)\nb = Checklist([\"Mat\", \"Towel\", \"Water\"])",
+   "got": "Yoga for half an hour, bring mat, towel and water",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": false,
+   "prompt_tokens": 35,
+   "tokens": 14,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Keep score between Tom and Ana, first to 11 wins",
+   "want": "root = Stack([a])\na = Row([Counter(\"Tom\", 0, 11), Counter(\"Ana\", 0, 11)])",
+   "got": "Tom wins 11 wins.",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": false,
+   "prompt_tokens": 35,
+   "tokens": 8,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "single",
+   "user": "Table tennis, me and you, up to 21",
+   "want": "root = Stack([a])\na = Row([Counter(\"Me\", 0, 21), Counter(\"You\", 0, 21)])",
+   "got": "Table tennis, me and you, up to 21.",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": false,
+   "prompt_tokens": 34,
+   "tokens": 14,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Beach trip, I need sunscreen, hat and a book",
+   "want": "root = Stack([a, b])\na = Text(\"Beach trip\")\nb = Checklist([\"Sunscreen\", \"Hat\", \"Book\"])",
+   "got": "Here's a simple and easy-to-use OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 34,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "Can I get 30 pages done in 45 minutes of reading",
+   "want": "root = Stack([a, b, c])\na = Text(\"Reading\")\nb = Counter(\"Pages\", 0, 30)\nc = Timer(\"Reading\", 2700)",
+   "got": "Yes, you can get 30 pages done in 45 minutes of reading. Here's how you can do it:\n\n1. Open the OpenUI Lang application.\n2. Click on the \"Open UI Lang\" button.\n3. Click on the \"Open UI Lang\" button again.\n4. Click on the \"Open UI Lang\" button again.\n5. Click on the \"Open UI Lang\" button again.\n6. Click on the \"Open UI Lang\" button again.\n7. Click on the \"Open UI Lang\" button again.\n8. Click on the \"Open UI",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 37,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "composition",
+   "user": "ok so um four sets of dips and like 45 seconds rest",
+   "want": "root = Stack([a, b, c])\na = Text(\"Dips\")\nb = Counter(\"Sets\", 0, 4)\nc = Timer(\"Rest\", 45)",
+   "got": "Here's how you can use OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang for Apple Watch\n\n// OpenUI Lang for iOS\n\n// OpenUI Lang for Android\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Firefox\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Chrome\n\n// OpenUI Lang for Chrome",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 36,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "modification",
+   "user": "root = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 4)\nc = Timer(\"Rest\", 60)\n\nActually make the rest 2 minutes",
+   "want": "root = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 4)\nc = Timer(\"Rest\", 120)",
+   "got": "Here's how you can implement OpenUI Lang for Apple Watch:\n\n```\nroot = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 4)\nc = Timer(\"Rest\", 60)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\n",
+   "errors": [],
+   "truncated": true,
+   "prompt_tokens": 74,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": true,
+   "parameters": false,
+   "composition": true,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "modification",
+   "user": "root = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 4)\nc = Timer(\"Rest\", 60)\n\nI'll do 6 sets",
+   "want": "root = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 6)\nc = Timer(\"Rest\", 60)",
+   "got": "Here's how you can implement OpenUI Lang for Apple Watch:\n\n```\nroot = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 4)\nc = Timer(\"Rest\", 60)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\n",
+   "errors": [],
+   "truncated": true,
+   "prompt_tokens": 73,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": true,
+   "parameters": false,
+   "composition": true,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "modification",
+   "user": "root = Stack([a, b])\na = Text(\"Gym bag\")\nb = Checklist([\"Shoes\", \"Towel\", \"Lock\"])\n\nPut headphones on there as well",
+   "want": "root = Stack([a, b])\na = Text(\"Gym bag\")\nb = Checklist([\"Shoes\", \"Towel\", \"Lock\", \"Headphones\"])",
+   "got": "Here's how you can use OpenUI Lang to create a new iOS app:\n\n```swift\nimport OpenUI\n\nclass App: UIApplication {\n    var app: App?\n    \n    init(app: App?) {\n        self.app = app\n    }\n    \n    func main() {\n        app?.start()\n    }\n    \n    func checkIn() {\n        app?.start()\n    }\n    \n    func checkOut() {\n        app?.start()\n    }\n    \n    func checkInAndOut() {\n        app?.start()\n    }\n    \n    func checkOutAndInOut() {\n        app?.start()\n    }\n    \n    func checkIn",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 62,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "modification",
+   "user": "root = Stack([a, b])\na = Text(\"Gym bag\")\nb = Checklist([\"Shoes\", \"Towel\", \"Lock\"])\n\nForget the towel",
+   "want": "root = Stack([a, b])\na = Text(\"Gym bag\")\nb = Checklist([\"Shoes\", \"Lock\"])",
+   "got": "root = Stack([a, b])\na = Text(\"Gym bag\")\nb = Checklist([\"Shoes\", \"Towel\", \"Lock\"])\n\nForget the towel",
+   "errors": [],
+   "truncated": false,
+   "prompt_tokens": 60,
+   "tokens": 39,
+   "syntax": true,
+   "schema": true,
+   "components": true,
+   "parameters": false,
+   "composition": true,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "modification",
+   "user": "root = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 4)\nc = Timer(\"Rest\", 60)\n\nI don't need the timer",
+   "want": "root = Stack([a, b])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 4)",
+   "got": "Here's how you can implement OpenUI Lang for Apple Watch:\n\n```\nroot = Stack([a, b, c])\na = Text(\"Squats\")\nb = Counter(\"Sets\", 0, 4)\nc = Timer(\"Rest\", 60)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\nroot.append(a)\nroot.append(b)\nroot.append(c)\n\n",
+   "errors": [],
+   "truncated": true,
+   "prompt_tokens": 73,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "unsupported",
+   "user": "How do I get to the train station",
+   "want": "root = Stack([a])\na = Unsupported(\"-\")",
+   "got": "To get to the train station, you can use the following steps:\n\n1. **Navigate to the train station**: Open the Apple Watch app on your wrist.\n\n2. **Navigate to the train station**: Tap on the Apple Watch icon (the Apple Watch icon is located on the top right corner of the screen) or the Apple Watch's home button.\n\n3. **Navigate to the train station**: Tap on the train station icon (the train station icon is located on the top right corner of the screen) or the Apple Watch's home button.\n\n4. **Select the train station**: Tap on the",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 30,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "unsupported",
+   "user": "Is it going to snow tonight",
+   "want": "root = Stack([a])\na = Unsupported(\"-\")",
+   "got": "Yes, it is going to snow tonight. The weather forecast predicts a significant snowfall, with temperatures expected to drop to around -20°C and -30°C by the end of the day. The forecast also predicts a significant drop in wind speed, with gusts expected to reach up to 100 km/h.\n\nThe forecast also predicts a significant drop in visibility, with visibility expected to drop to around 100 meters by the end of the day. This is expected to be a significant impact on outdoor activities, such as hiking, skiing, and snowboarding.\n\nAdditionally, the forecast",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 28,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "unsupported",
+   "user": "Ring my sister",
+   "want": "root = Stack([a])\na = Unsupported(\"-\")",
+   "got": "Ring my sister.",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": false,
+   "prompt_tokens": 25,
+   "tokens": 5,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "unsupported",
+   "user": "Put on some Beatles",
+   "want": "root = Stack([a])\na = Unsupported(\"-\")",
+   "got": "Here's a simple OpenUI Lang for Apple Watch:\n\n```\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n\n// OpenUI Lang\n",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 27,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "unsupported",
+   "user": "What's my pulse",
+   "want": "root = Stack([a])\na = Unsupported(\"-\")",
+   "got": "Your pulse is a feature that allows you to control the speed and direction of your heartbeat. Here's how it works:\n\n1. You can set the pulse rate by tapping on the heart rate icon in the Apple Watch app.\n2. You can adjust the pulse rate by tapping on the heart rate icon in the Apple Watch app.\n3. You can also set the pulse rate to a specific time by tapping on the heart rate icon in the Apple Watch app.\n4. You can also set the pulse rate to a specific time by tapping on the heart rate icon in the Apple Watch app.\n5. You can also",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 26,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "unsupported",
+   "user": "Start a timer",
+   "want": "root = Stack([a])\na = Unsupported(\"-\")",
+   "got": "Here's a simple timer timer for the Apple Watch:\n\n```\n1. 1. 2. 3. 4. 5.\n```\n\nThis timer is designed to be used in a variety of applications, including:\n\n* **Task Management**: Set a timer to complete a task, such as checking your watch, making a phone call, or sending a text.\n* **Scheduling**: Set a timer to schedule a task, such as scheduling a call with a friend or sending a text to a friend.\n* **Task Management**: Set a timer to complete a task, such as",
+   "errors": [
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 25,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  },
+  {
+   "category": "unsupported",
+   "user": "Make me a checklist",
+   "want": "root = Stack([a])\na = Unsupported(\"-\")",
+   "got": "Here's a checklist for making a checklist for a checklist:\n\n1. **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **Checklist Item:**\n\n* **",
+   "errors": [
+    "truncated",
+    "noRoot"
+   ],
+   "truncated": true,
+   "prompt_tokens": 26,
+   "tokens": 128,
+   "syntax": false,
+   "schema": false,
+   "components": false,
+   "parameters": false,
+   "composition": false,
+   "success": false,
+   "exact": false
+  }
+ ]
+}

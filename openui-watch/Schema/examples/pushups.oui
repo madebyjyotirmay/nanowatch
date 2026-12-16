@@ -1,0 +1,4 @@
+root = Stack([a, b, c])
+a = Text("Push-ups")
+b = Counter("Sets", 0, 3)
+c = Timer("Rest", 60)

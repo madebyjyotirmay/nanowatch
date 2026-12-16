@@ -1,0 +1,22 @@
+# Generated from components.json 1.0.0 by scripts/generate_grammar.py. Don't edit.
+root ::= shape1 | shape2 | shape3 | shape4 | shape5 | shape6 | shape7 | shape8
+shape1 ::= "root = Stack([a])" "\na = " item
+shape2 ::= "root = Stack([a, b])" "\na = " item "\nb = " item
+shape3 ::= "root = Stack([a, b, c])" "\na = " item "\nb = " item "\nc = " item
+shape4 ::= "root = Stack([a, b, c, d])" "\na = " item "\nb = " item "\nc = " item "\nd = " item
+shape5 ::= "root = Stack([a, b, c, d, e])" "\na = " item "\nb = " item "\nc = " item "\nd = " item "\ne = " item
+shape6 ::= "root = Stack([a, b, c, d, e, f])" "\na = " item "\nb = " item "\nc = " item "\nd = " item "\ne = " item "\nf = " item
+shape7 ::= "root = Stack([a, b, c, d, e, f, g])" "\na = " item "\nb = " item "\nc = " item "\nd = " item "\ne = " item "\nf = " item "\ng = " item
+shape8 ::= "root = Stack([a, b, c, d, e, f, g, h])" "\na = " item "\nb = " item "\nc = " item "\nd = " item "\ne = " item "\nf = " item "\ng = " item "\nh = " item
+item ::= leaf | row
+leaf ::= text | timer | counter | checklist | unsupported
+row ::= "Row(" "[" leaf (", " leaf){1,3} "]" ")"
+text ::= "Text(" string ")"
+timer-seconds ::= [1-9] | [1-9] [0-9] | [1-9] [0-9] [0-9] | [1-9] [0-9] [0-9] [0-9] | [1-7] [0-9] [0-9] [0-9] [0-9] | "8" [0-5] [0-9] [0-9] [0-9] | "8" "6" [0-3] [0-9] [0-9] | "8" "6" "4" "0" "0"
+timer ::= "Timer(" string ", " timer-seconds ")"
+counter-initial ::= [0-9] | [1-9] [0-9] | [1-9] [0-9] [0-9] | [1-9] [0-9] [0-9] [0-9]
+counter-target ::= [1-9] | [1-9] [0-9] | [1-9] [0-9] [0-9] | [1-9] [0-9] [0-9] [0-9]
+counter ::= "Counter(" string ", " counter-initial ", " counter-target ")"
+checklist ::= "Checklist(" "[" string (", " string){0,11} "]" ")"
+unsupported ::= "Unsupported(" string ")"
+string ::= "\"" [^"\\\x00-\x20] [^"\\\x00-\x1F]{0,119} "\""

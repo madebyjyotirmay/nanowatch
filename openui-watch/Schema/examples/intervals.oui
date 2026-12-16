@@ -1,0 +1,8 @@
+root = Stack([a, plan, b, c, go])
+a = Text("Hill sprints")
+plan = IntervalTimer(30, 60, 6)
+b = Row([d, e])
+d = Metric("Distance", 2.4, "km")
+e = Toggle("Warm-up", false)
+c = Progress("Week", 3, 5)
+go = Button("Start", "timer.start plan")

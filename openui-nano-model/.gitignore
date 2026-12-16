@@ -1,0 +1,12 @@
+.venv/
+.hf/
+.build/
+.build-llama/
+third_party/
+models/
+data-small/
+runtime/llama.xcframework/
+watch/App/nano.gguf
+xcuserdata/
+__pycache__/
+.DS_Store

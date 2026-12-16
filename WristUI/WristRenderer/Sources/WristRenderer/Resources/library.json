@@ -1,0 +1,202 @@
+{
+  "root": "Card",
+  "components": {
+    "Card": {
+      "signature": "Card(title: string, children?: (Text | List | Checkbox | Button)[])",
+      "description": "The whole answer. Exactly one per reply."
+    },
+    "Text": {
+      "signature": "Text(text: string, style?: \"body\" | \"title\" | \"note\")",
+      "description": "One or two short sentences."
+    },
+    "List": {
+      "signature": "List(children: (Text | Checkbox)[], title?: string)",
+      "description": "A group of short rows."
+    },
+    "Checkbox": {
+      "signature": "Checkbox(label: string, checked?: $binding<boolean>)",
+      "description": "A step or item the user ticks off."
+    },
+    "Button": {
+      "signature": "Button(label: string, action?: ActionExpression)",
+      "description": "A button. Use at most two."
+    }
+  },
+  "schema": {
+    "$defs": {
+      "ActionExpression": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "const": "open_url"
+              },
+              "url": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "url"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "const": "continue_conversation"
+              },
+              "context": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string"
+              },
+              "params": {
+                "type": "object"
+              }
+            },
+            "required": [
+              "type"
+            ]
+          }
+        ]
+      },
+      "Card": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "children": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Text"
+                },
+                {
+                  "$ref": "#/$defs/List"
+                },
+                {
+                  "$ref": "#/$defs/Checkbox"
+                },
+                {
+                  "$ref": "#/$defs/Button"
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "description": "The whole answer. Exactly one per reply."
+      },
+      "Text": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "style": {
+            "type": "string",
+            "enum": [
+              "body",
+              "title",
+              "note"
+            ]
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "description": "One or two short sentences."
+      },
+      "List": {
+        "type": "object",
+        "properties": {
+          "children": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Text"
+                },
+                {
+                  "$ref": "#/$defs/Checkbox"
+                }
+              ]
+            }
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "children"
+        ],
+        "description": "A group of short rows."
+      },
+      "Checkbox": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "checked": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "description": "A step or item the user ticks off."
+      },
+      "Button": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "action": {
+            "$ref": "#/$defs/ActionExpression"
+          }
+        },
+        "required": [
+          "label"
+        ],
+        "description": "A button. Use at most two."
+      }
+    },
+    "properties": {
+      "Card": {
+        "$ref": "#/$defs/Card"
+      },
+      "Text": {
+        "$ref": "#/$defs/Text"
+      },
+      "List": {
+        "$ref": "#/$defs/List"
+      },
+      "Checkbox": {
+        "$ref": "#/$defs/Checkbox"
+      },
+      "Button": {
+        "$ref": "#/$defs/Button"
+      }
+    }
+  },
+  "id": "wrist"
+}

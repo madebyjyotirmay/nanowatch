@@ -1,0 +1,108 @@
+{
+  "id": "openui-watch",
+  "version": "1.0.0",
+  "root": "Stack",
+  "limits": {
+    "components": 16,
+    "depth": 4,
+    "textLength": 120
+  },
+  "components": [
+    {
+      "name": "Stack", "priority": "P0", "model": true,
+      "description": "A vertical group. The root of every program.",
+      "props": [{ "name": "children", "type": "components", "maxItems": 16 }]
+    },
+    {
+      "name": "Row", "priority": "P0", "model": true,
+      "description": "Two or three small items side by side.",
+      "props": [{ "name": "children", "type": "components", "maxItems": 4 }]
+    },
+    {
+      "name": "Text", "priority": "P0", "model": true,
+      "description": "A title or a short sentence.",
+      "props": [{ "name": "content", "type": "string" }]
+    },
+    {
+      "name": "Timer", "priority": "P0", "model": true,
+      "description": "A countdown the user starts, at most 24 hours.",
+      "props": [
+        { "name": "label", "type": "string" },
+        { "name": "seconds", "type": "integer", "minimum": 1, "maximum": 86400 }
+      ],
+      "actions": ["timer.start", "timer.pause", "timer.reset"]
+    },
+    {
+      "name": "Counter", "priority": "P0", "model": true,
+      "description": "Counts from an initial value towards a target.",
+      "props": [
+        { "name": "label", "type": "string" },
+        { "name": "initial", "type": "integer", "minimum": 0, "maximum": 9999 },
+        { "name": "target", "type": "integer", "minimum": 1, "maximum": 9999 }
+      ],
+      "actions": ["counter.increment", "counter.decrement"]
+    },
+    {
+      "name": "Checklist", "priority": "P0", "model": true,
+      "description": "Items to tick off.",
+      "props": [{ "name": "items", "type": "strings", "minItems": 1, "maxItems": 12 }],
+      "actions": ["checklist.toggle"]
+    },
+    {
+      "name": "Unsupported", "priority": "P0", "model": true,
+      "description": "Says why a request can't be shown, or asks for a missing detail.",
+      "props": [{ "name": "message", "type": "string" }]
+    },
+    {
+      "name": "Stopwatch", "priority": "P1", "model": false,
+      "description": "Counts up from zero.",
+      "props": [{ "name": "label", "type": "string" }],
+      "actions": ["timer.start", "timer.pause", "timer.reset"]
+    },
+    {
+      "name": "Progress", "priority": "P1", "model": false,
+      "description": "A bar that shows value out of max.",
+      "props": [
+        { "name": "label", "type": "string" },
+        { "name": "value", "type": "number", "minimum": 0 },
+        { "name": "max", "type": "number", "minimum": 0.001 }
+      ]
+    },
+    {
+      "name": "Metric", "priority": "P1", "model": false,
+      "description": "One large number with a unit.",
+      "props": [
+        { "name": "label", "type": "string" },
+        { "name": "value", "type": "number" },
+        { "name": "unit", "type": "string" }
+      ]
+    },
+    {
+      "name": "IntervalTimer", "priority": "P1", "model": false,
+      "description": "Alternates work and rest, in seconds, for a number of rounds.",
+      "props": [
+        { "name": "work", "type": "integer", "minimum": 1, "maximum": 3600 },
+        { "name": "rest", "type": "integer", "minimum": 0, "maximum": 3600 },
+        { "name": "rounds", "type": "integer", "minimum": 1, "maximum": 50 }
+      ],
+      "actions": ["timer.start", "timer.pause", "timer.reset"]
+    },
+    {
+      "name": "Toggle", "priority": "P1", "model": false,
+      "description": "An on/off switch.",
+      "props": [
+        { "name": "label", "type": "string" },
+        { "name": "initial", "type": "boolean" }
+      ],
+      "actions": ["toggle.flip"]
+    },
+    {
+      "name": "Button", "priority": "P1", "model": false,
+      "description": "Runs a native action on another component, written as \"timer.start rest\".",
+      "props": [
+        { "name": "label", "type": "string" },
+        { "name": "action", "type": "action" }
+      ]
+    }
+  ]
+}

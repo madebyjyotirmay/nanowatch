@@ -1,0 +1,36 @@
+{
+  "seed": 7,
+  "schema_version": "1.0.0",
+  "sha256": "408ec945a06659c52aa17030cdab6c4b85d645e331a9cd22407697df2a464646",
+  "sizes": {
+    "train": 10897,
+    "valid": 300,
+    "test": 300
+  },
+  "categories": {
+    "train": {
+      "single": 2602,
+      "composition": 3239,
+      "numbers": 1686,
+      "modification": 1214,
+      "unsupported": 1005,
+      "variation": 1151
+    },
+    "valid": {
+      "composition": 90,
+      "modification": 30,
+      "numbers": 45,
+      "unsupported": 30,
+      "variation": 30,
+      "single": 75
+    },
+    "test": {
+      "composition": 90,
+      "modification": 30,
+      "numbers": 45,
+      "unsupported": 30,
+      "variation": 30,
+      "single": 75
+    }
+  }
+}
