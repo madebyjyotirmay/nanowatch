@@ -1,4 +1,4 @@
-# The released model: trains all weights on the larger dataset (generate_prompts.py --extra 3.5).
+# The released model: trains all 30 layers on the larger dataset (generate_prompts.py --extra 3.5).
 model: models/base
 train: true
 data: data

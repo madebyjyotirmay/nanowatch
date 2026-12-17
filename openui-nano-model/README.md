@@ -17,7 +17,7 @@ c = Timer("Rest", 60)
 | | |
 |---|---|
 | Base | SmolLM2-135M-Instruct |
-| Training | All weights, 3,600 steps, batch 8 (`configs/full.yaml`), about 20 minutes on an M4 |
+| Training | All 30 layers (106.2M of 134.5M weights), 3,600 steps, batch 8 (`configs/full.yaml`), about 20 minutes on an M4 |
 | Shipped file | `nano-q5_k_m.gguf`, 112 MB |
 | Limits | 512-token context, 128-token output, English |
 
@@ -54,6 +54,7 @@ Needs an Apple silicon Mac, Xcode, and Homebrew's `llama.cpp`. Put the base mode
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install --require-hashes -r requirements.lock.txt
+(cd ../openui-watch && swift build -c release --product openui-watch-check)
 .venv/bin/python scripts/generate_prompts.py --extra 3.5
 .venv/bin/python scripts/generate_grammar.py
 .venv/bin/python scripts/test_grammar.py

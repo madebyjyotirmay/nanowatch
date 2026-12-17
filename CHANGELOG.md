@@ -67,14 +67,14 @@ Percentage of screens fully right, with the grammar on.
 |---|---|---|
 | Stock SmolLM2-135M, Q4 | 0.3 | 0 |
 | Round 1, LoRA, Q8 | 37.3 | 40 |
-| Round 2, all weights, full precision | 87.0 | 70 |
+| Round 2, all 30 layers, full precision | 87.0 | 70 |
 | Round 2, Q5 (shipped) | 86.0 | 66 |
 
 All round 2 screens were valid with the grammar on.
 
 ### Changed
 
-- Replaced the planned LoRA training with training all weights on more data, because round 1 reached only 37%.
+- Replaced the planned LoRA training with training all 30 layers (79% of the weights) on more data, because round 1 reached only 37%.
 
 ### Fixed
 
