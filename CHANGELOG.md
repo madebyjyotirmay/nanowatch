@@ -6,10 +6,29 @@ Newest first. Nothing has been published or released yet.
 
 ### Still open
 
-- Run the Benchmark screen on a physical Apple Watch Series 6. Speed (at least 8 tokens/s), first UI (under 5 s), complete UI (under 12 s), memory and battery are all unmeasured there.
+- Measure battery use on the Watch.
 - Check haptics, notification delivery, the Digital Crown and VoiceOver on a physical Watch.
 - Choose a licence for `openui-watch` and `openui-nano-model`.
 - Publish the code and model, record the airplane-mode video, post and submit.
+
+## 2026-12-18
+
+### Changed
+
+- **Colourful screens.** Each kind of block has its own colour: timers orange, counters green, checklists blue, unsupported answers yellow. Blocks of one kind side by side, such as a scoreboard, get a colour each. The renderer picks colours, never the model.
+- **Icons from labels.** "Push-ups", "Green tea" and "Shopping list" get a matching icon, chosen by keyword in code.
+- **Progress you can see.** A timer alone on its screen is a large ring that drains. Every timer turns red in its last 10 seconds and green when done. Counters fill a ring towards their target. Checklists show "2 of 4 done", then "All done".
+
+### Fixed
+
+- In NanoWatch, the Change and Try again buttons no longer cover the last block. The screen scrolls far enough to clear them.
+
+### Verified
+
+- **Apple Watch Series 6, Release build:** 30.5 tokens/s, first UI 1.2 s, complete UI 2.1 s, peak memory 87.3 MB, model load 0.8 s, 5 of 5 valid. This meets the plan's speed and response-time gates (8 tokens/s, 5 s, 12 s).
+- Renderer: 21 of 21 tests pass, including checks that every icon exists.
+- Simulator: colours, the draining ring, red last seconds, the green finish, the counter ring, checklist ticks and the scroll fix.
+- NanoWatch builds for Watch hardware.
 
 ## 2026-12-17
 

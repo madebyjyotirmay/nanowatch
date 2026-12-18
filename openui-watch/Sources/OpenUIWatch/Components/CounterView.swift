@@ -3,29 +3,36 @@ import SwiftUI
 /// Counts with two buttons, or with the Digital Crown once tapped.
 struct CounterView: View {
     let context: ComponentContext
+    @Environment(\.rowTint) private var rowTint
     @FocusState private var isFocused: Bool
     @State private var crown = 0.0
 
     private var value: Int { if case .count(let value)? = context.state { value } else { context.node.integer("initial") } }
     private var target: Int { context.node.integer("target") }
     private var isDone: Bool { value >= target }
+    private var tint: Color { rowTint ?? Palette.tint(for: "Counter") }
 
     var body: some View {
-        Panel {
+        Panel(tint: tint) {
             VStack(alignment: .leading, spacing: 6) {
-                Text(context.node.string("label")).font(.caption).foregroundStyle(.secondary)
+                BlockHeader(text: context.node.string("label"), type: "Counter", tint: tint)
                 HStack {
-                    button("minus", .decrement).disabled(value == 0)
+                    button("minus", .decrement, filled: false).disabled(value == 0)
                     Spacer(minLength: 4)
-                    HStack(alignment: .firstTextBaseline, spacing: 2) {
-                        Text("\(value)").font(.title2.monospacedDigit()).contentTransition(.numericText())
-                        Text("/\(target)").font(.footnote).foregroundStyle(.secondary)
+                    ZStack {
+                        Ring(fraction: target > 0 ? Double(value) / Double(target) : 0, color: isDone ? Palette.done : tint, width: 5)
+                        VStack(spacing: 0) {
+                            Text("\(value)").font(.title3.monospacedDigit().weight(.semibold)).contentTransition(.numericText())
+                            Text(isDone ? "done" : "of \(target)").font(.system(size: 10)).foregroundStyle(.secondary)
+                        }
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .padding(.horizontal, 6)
                     }
-                    .foregroundStyle(isDone ? AnyShapeStyle(.green) : AnyShapeStyle(.primary))
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.6)
+                    .frame(width: 56, height: 56)
+                    .animation(.spring, value: value)
                     Spacer(minLength: 4)
-                    button("plus", .increment)
+                    button("plus", .increment, filled: true)
                 }
             }
         }
@@ -53,7 +60,7 @@ struct CounterView: View {
         }
     }
 
-    private func button(_ symbol: String, _ action: NativeAction) -> some View {
+    private func button(_ symbol: String, _ action: NativeAction, filled: Bool) -> some View {
         Button {
             let wasDone = isDone
             withAnimation { context.perform(action) }
@@ -61,8 +68,9 @@ struct CounterView: View {
         } label: {
             Image(systemName: symbol)
                 .font(.body.weight(.semibold))
+                .foregroundStyle(filled ? AnyShapeStyle(.black) : AnyShapeStyle(tint))
                 .frame(width: 40, height: 40)
-                .background(.quaternary, in: .circle)
+                .background(filled ? AnyShapeStyle(tint) : AnyShapeStyle(tint.opacity(0.25)), in: .circle)
                 .contentShape(.circle)
         }
         .buttonStyle(.plain)

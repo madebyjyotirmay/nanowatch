@@ -96,7 +96,12 @@ private struct ProgramScreen: View {
 
     var body: some View {
         Group {
-            if let failure { Text(failure).font(.footnote) } else { ProgramView(session: session) }
+            if let failure {
+                Text(failure).font(.footnote)
+            } else {
+                // Room to scroll the last block clear of the Change and Try again buttons.
+                ProgramView(session: session).contentMargins(.bottom, 56, for: .scrollContent)
+            }
         }
         .toolbar {
             ToolbarItemGroup(placement: .bottomBar) {

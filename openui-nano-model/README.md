@@ -10,7 +10,7 @@ b = Counter("Sets", 0, 3)
 c = Timer("Rest", 60)
 ```
 
-**Status:** accuracy is measured on a Mac. Speed, memory and battery on a physical Watch have not been measured yet.
+**Status:** accuracy is measured on a Mac. Speed and memory are measured on an Apple Watch Series 6; battery use is not measured yet.
 
 ## Model
 
@@ -67,6 +67,18 @@ runtime/build_llama.sh
 `train.sh` runs at low priority in a sandbox with no internet access and limited write access.
 
 ## On the Watch
+
+Measured on an Apple Watch Series 6 (watchOS 26.6.1) with the Release build, Q5 model and grammar on. Averages over the Benchmark screen's 5 requests, 2026-12-18:
+
+| Measure | Result | Plan's target |
+|---|---|---|
+| Speed | 30.5 tokens/s | 8 or more |
+| First UI | 1.2 s | under 5 s |
+| Complete UI | 2.1 s | under 12 s |
+| Valid screens | 5 of 5 | 100% |
+| Peak memory | 87.3 MB | |
+| Model load | 0.8 s | |
+| Prompt | 0.6 s | |
 
 Open `watch/NanoWatch.xcodeproj`, choose your signing team, and run it on a Series 6 or later. The Benchmark screen reports load time, tokens per second, time to first and complete UI, and peak memory. The Watch build uses S6 chip instructions, so Series 4, Series 5 and the first SE can't run it.
 

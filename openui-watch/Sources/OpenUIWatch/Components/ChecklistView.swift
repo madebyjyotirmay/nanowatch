@@ -12,9 +12,16 @@ struct ChecklistView: View {
         }
     }
     private var ticked: Set<String> { if case .ticks(let items)? = context.state { items } else { [] } }
+    private let tint = Palette.tint(for: "Checklist")
 
     var body: some View {
-        VStack(spacing: 6) {
+        let done = items.filter { ticked.contains($0.key) }.count
+        let allDone = done == items.count && !items.isEmpty
+        VStack(alignment: .leading, spacing: 6) {
+            BlockHeader(text: allDone ? "All done" : "\(done) of \(items.count) done", type: "Checklist",
+                        tint: allDone ? Palette.done : tint, symbol: allDone ? "checkmark.seal.fill" : nil)
+                .contentTransition(.numericText())
+                .animation(.default, value: done)
             ForEach(items, id: \.key) { item in
                 let isOn = ticked.contains(item.key)
                 // A whole-row target: the system switch is too small to hit on the move.
@@ -22,10 +29,10 @@ struct ChecklistView: View {
                     context.perform(.tick(item.key))
                     if ticked.count == items.count { Haptics.success() } else { Haptics.tap() }
                 } label: {
-                    Panel {
+                    Panel(tint: isOn ? Palette.done : tint) {
                         HStack(alignment: .firstTextBaseline, spacing: 8) {
                             Image(systemName: isOn ? "checkmark.circle.fill" : "circle")
-                                .foregroundStyle(isOn ? AnyShapeStyle(.tint) : AnyShapeStyle(.secondary))
+                                .foregroundStyle(isOn ? Palette.done : tint)
                             Text(item.label)
                                 .foregroundStyle(isOn ? .secondary : .primary)
                                 .fixedSize(horizontal: false, vertical: true)
@@ -46,6 +53,7 @@ struct ToggleView: View {
     var body: some View {
         if case .toggle(let isOn)? = context.state {
             Toggle(context.node.string("label"), isOn: Binding(get: { isOn }, set: { if $0 != isOn { context.perform(.flip) } }))
+                .tint(Palette.tint(for: "Toggle"))
         }
     }
 }

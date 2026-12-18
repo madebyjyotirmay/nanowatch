@@ -2,6 +2,9 @@ import Foundation
 import OpenUIWatchSchema
 import SwiftUI
 import Testing
+#if os(macOS)
+import AppKit
+#endif
 @testable import OpenUIWatch
 
 private final class Alerts: TimerAlerts, @unchecked Sendable {
@@ -162,6 +165,26 @@ final class SessionTests {
     }
 
     /// Every component in the schema has a view that draws something.
+    @Test func iconsComeFromLabelWords() {
+        #expect(Symbols.symbol(for: "Push-ups") == "figure.strengthtraining.traditional")
+        #expect(Symbols.symbol(for: "Green tea") == "cup.and.saucer")
+        #expect(Symbols.symbol(for: "Hill sprints") == "figure.run")
+        #expect(Symbols.symbol(for: "Shopping list") == "basket")
+        #expect(Symbols.symbol(for: "Gym bag") == "dumbbell")
+        #expect(Symbols.symbol(for: "Rest") == "pause.circle")
+        // Short keywords match whole words only.
+        #expect(Symbols.symbol(for: "Interest") == nil)
+        #expect(Symbols.symbol(for: "Settings") == nil)
+    }
+
+    #if os(macOS)
+    @Test func everyIconExists() {
+        for symbol in Symbols.all {
+            #expect(NSImage(systemSymbolName: symbol, accessibilityDescription: nil) != nil, "\(symbol)")
+        }
+    }
+    #endif
+
     @Test func everyComponentRenders() throws {
         let examples = """
         root = Stack([r, t, m, c, l, u, s, p, k, i, g, b])

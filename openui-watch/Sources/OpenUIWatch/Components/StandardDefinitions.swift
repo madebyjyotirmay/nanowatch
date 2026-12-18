@@ -6,21 +6,9 @@ extension ComponentRegistry {
             VStack(alignment: .leading, spacing: 10) { context.children() }
                 .frame(maxWidth: .infinity, alignment: .leading)
         },
-        "Row": ComponentDefinition { context in
-            // Side by side when everything fits, otherwise stacked.
-            ViewThatFits(in: .horizontal) {
-                HStack(spacing: 8) { context.children() }
-                VStack(alignment: .leading, spacing: 8) { context.children() }
-            }
-        },
-        "Text": ComponentDefinition { context in
-            Text(context.node.string("content")).fixedSize(horizontal: false, vertical: true)
-        },
-        "Unsupported": ComponentDefinition { context in
-            Label(context.node.string("message"), systemImage: "questionmark.circle")
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-        },
+        "Row": ComponentDefinition { RowView(context: $0) },
+        "Text": ComponentDefinition { TextBlock(context: $0) },
+        "Unsupported": ComponentDefinition { UnsupportedBlock(context: $0) },
         "Counter": ComponentDefinition(
             initialState: { .count($0.integer("initial")) },
             stateKey: { "Counter|\($0.string("label"))|\($0.integer("initial"))" }
@@ -44,18 +32,25 @@ extension ComponentRegistry {
         ) { ToggleView(context: $0) },
         "Progress": ComponentDefinition { context in
             let value = context.node.number("value"), max = context.node.number("max")
-            ProgressView(value: min(value, max), total: max) {
-                Text(context.node.string("label"))
-            } currentValueLabel: {
-                Text("\(value.formatted()) of \(max.formatted())")
+            let tint = Palette.tint(for: "Progress")
+            Panel(tint: tint) {
+                ProgressView(value: min(value, max), total: max) {
+                    BlockHeader(text: context.node.string("label"), type: "Progress", tint: tint)
+                } currentValueLabel: {
+                    Text("\(value.formatted()) of \(max.formatted())")
+                }
+                .tint(value >= max ? Palette.done : tint)
             }
         },
         "Metric": ComponentDefinition { context in
-            VStack(alignment: .leading, spacing: 0) {
-                Text(context.node.string("label")).font(.caption).foregroundStyle(.secondary)
-                HStack(alignment: .firstTextBaseline, spacing: 3) {
-                    Text(context.node.number("value").formatted()).font(.title2.monospacedDigit())
-                    Text(context.node.string("unit")).font(.caption).foregroundStyle(.secondary)
+            let tint = Palette.tint(for: "Metric")
+            Panel(tint: tint) {
+                VStack(alignment: .leading, spacing: 0) {
+                    BlockHeader(text: context.node.string("label"), type: "Metric", tint: tint)
+                    HStack(alignment: .firstTextBaseline, spacing: 3) {
+                        Text(context.node.number("value").formatted()).font(.title2.monospacedDigit()).foregroundStyle(tint)
+                        Text(context.node.string("unit")).font(.caption).foregroundStyle(.secondary)
+                    }
                 }
             }
             .accessibilityElement(children: .combine)
@@ -63,18 +58,8 @@ extension ComponentRegistry {
         "Button": ComponentDefinition { context in
             Button(context.node.string("label")) { context.session.perform(context.node.string("action")) }
                 .buttonStyle(.borderedProminent)
+                .tint(Palette.tint(for: "Timer"))
                 .disabled(context.session.isStreaming)
         },
     ]
-}
-
-/// The common background of everything that can be touched.
-struct Panel<Content: View>: View {
-    @ViewBuilder let content: Content
-    var body: some View {
-        content
-            .padding(10)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .background(.quaternary, in: .rect(cornerRadius: 14))
-    }
 }
