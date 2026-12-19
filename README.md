@@ -14,6 +14,8 @@ NanoWatch is SmolLM2-135M fine-tuned on OpenUI Lang, running offline on a 2020 A
 
 Built for the Burn The Chat OpenUI Buildathon.
 
+**Model on Hugging Face:** [jyotirmayk/NanoWatch-135M](https://huggingface.co/jyotirmayk/NanoWatch-135M), with GGUF files for llama.cpp, full weights and the OpenUI grammar.
+
 ```
 > Track bicep workout, three sets, 10 repetitions
 root = Stack([a, b, c])
