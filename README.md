@@ -1,4 +1,36 @@
-# OpenUI on Apple Watch
+# NanoWatch
+
+**An LLM trained on OpenUI, running on Apple Watch.**
+
+<img src="docs/nanowatch-water.png" alt="Apple Watch in airplane mode showing a water counter, 0 of 8, drawn from the model's output" width="300" align="right">
+
+NanoWatch is SmolLM2-135M fine-tuned on OpenUI Lang, running offline on a 2020 Apple Watch. Ask by voice, Scribble or tap, and the model writes the screen on the Watch. The renderer draws it as native SwiftUI while it streams, with working buttons. It works in airplane mode, with no cloud.
+
+Built for the Burn The Chat OpenUI Buildathon.
+
+```
+> Track bicep workout, three sets, 10 repetitions
+root = Stack([a, b, c])
+a = Text("Bicep workout")
+b = Counter("Sets", 0, 3)
+c = Counter("Reps", 0, 10)
+```
+
+## Results
+
+Training took the model from 0.3% to 86% of screens fully right on 300 held-out test requests, and to 66% on 50 hand-written ones. Grammar-constrained decoding means every answer is a valid screen. Details are in the [model README](openui-nano-model/README.md).
+
+Apple Watch Series 6 (2020), Release build, averaged over 5 requests:
+
+| Generation | First UI | Complete UI | Peak memory | Model load | Valid screens |
+|---|---|---|---|---|---|
+| 30.5 tokens/s | 1.2 s | 2.1 s | 87.3 MB | 0.8 s | 5 of 5 |
+
+The shipped model file is 112 MB (Q5).
+
+<br clear="right">
+
+## What's in this repo
 
 | Folder | What it is |
 |---|---|
