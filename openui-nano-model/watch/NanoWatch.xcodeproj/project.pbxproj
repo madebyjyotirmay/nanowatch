@@ -12,6 +12,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		C10000000000000000000090 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
 		C10000000000000000000010 /* NanoWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NanoWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -35,6 +36,7 @@
 		C10000000000000000000022 = {
 			isa = PBXGroup;
 			children = (
+				C10000000000000000000090 /* Config.xcconfig */,
 				C10000000000000000000020 /* App */,
 				C10000000000000000000023 /* Products */,
 			);
@@ -132,7 +134,6 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5D3M5B58QH;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Nano;
 				INFOPLIST_KEY_WKApplication = YES;
@@ -155,7 +156,6 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5D3M5B58QH;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Nano;
 				INFOPLIST_KEY_WKApplication = YES;
@@ -175,6 +175,7 @@
 		};
 		C10000000000000000000084 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C10000000000000000000090 /* Config.xcconfig */;
 			buildSettings = {
 				APP_ID = dev.openuiwatch.nano;
 				CLANG_ENABLE_MODULES = YES;
@@ -189,6 +190,7 @@
 		};
 		C10000000000000000000085 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C10000000000000000000090 /* Config.xcconfig */;
 			buildSettings = {
 				APP_ID = dev.openuiwatch.nano;
 				CLANG_ENABLE_MODULES = YES;

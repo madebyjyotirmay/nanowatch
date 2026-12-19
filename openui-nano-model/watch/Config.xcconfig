@@ -1,0 +1,4 @@
+// Shared build settings for NanoWatch.
+// Your Apple team ID goes in Signing.xcconfig next to this file, which git ignores.
+// Copy Signing.example.xcconfig to Signing.xcconfig and fill it in, or pick a team in Xcode.
+#include? "Signing.xcconfig"

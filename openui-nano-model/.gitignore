@@ -10,3 +10,4 @@ watch/App/nano.gguf
 xcuserdata/
 __pycache__/
 .DS_Store
+watch/Signing.xcconfig
