@@ -2,6 +2,12 @@
 
 **An LLM trained on OpenUI, running on Apple Watch.**
 
+## Demo
+
+https://github.com/user-attachments/assets/2b4c29a2-5009-4625-ae7e-7c9461fe85ba
+
+## About
+
 <img src="docs/nanowatch-water.png" alt="Apple Watch in airplane mode showing a water counter, 0 of 8, drawn from the model's output" width="300" align="right">
 
 NanoWatch is SmolLM2-135M fine-tuned on OpenUI Lang, running offline on a 2020 Apple Watch. Ask by voice, Scribble or tap, and the model writes the screen on the Watch. The renderer draws it as native SwiftUI while it streams, with working buttons. It works in airplane mode, with no cloud.
